@@ -1,0 +1,38 @@
+# Special Pattern Test Data
+
+# High-entropy brainwallet phrases (potential passphrases)
+The quick brown fox jumps over the lazy dog with great enthusiasm and wonderful energy today
+correct horse battery staple mountain river ocean deep forest ancient wisdom keeper of secrets
+
+# Multiple-word high-entropy phrases
+My grandmother always told me that life is like a box of chocolates you never know what you're going to get
+
+# JSON with Trezor watch-only flag
+{
+  "wallet_type": "trezor",
+  "watch_only": true,
+  "device_info": {
+    "model": "1",
+    "vendor": "SatoshiLabs"
+  }
+}
+
+# Dark Wallet stealth payment code (96 characters starting with 6)
+6abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ1234567890abcdefghijklmnopqrstuvwxyzABCDEF
+
+# TrueCrypt container signatures
+Some file content with TRUE signature embedded
+Another file with VERA signature for VeraCrypt
+
+# Mixed content file with multiple patterns
+{
+  "wallet_backup": {
+    "seed": "abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon about",
+    "master_key": "xprv9s21ZrQH143K3QTDL4LXw2F7HEK3wJUD2nW2nRk4stbPy6cq3jPPqjiChkVvvNKmPGJxWUtg6LnF5kejMRNNU3TGtRBeJgk33yuGBxrMPHi",
+    "addresses": [
+      "1A1zP1eP5QGefi2DMPTfTL5SLmv7DivfNa",
+      "bc1qw508d6qejxtdg4y5r3zarvary0c5xw7kv8f3t4"
+    ],
+    "encrypted_key": "6PfQu77ygVyJLZjfvMLyhLMQbYnu5uguoJJ4kMCLqWwPEdfpwANVS13gs7"
+  }
+}

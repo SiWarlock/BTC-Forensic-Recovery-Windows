@@ -1,0 +1,25 @@
+# Extended Key Test Data (BIP32 HD Keys)
+
+# xprv (mainnet private extended keys)
+xprv9s21ZrQH143K3QTDL4LXw2F7HEK3wJUD2nW2nRk4stbPy6cq3jPPqjiChkVvvNKmPGJxWUtg6LnF5kejMRNNU3TGtRBeJgk33yuGBxrMPHi
+
+# xpub (mainnet public extended keys)
+xpub661MyMwAqRbcFtXgS5sYJABqqG9YLmC4Q1Rdap9gCHxPHNTRhV4kLEu8ELdVwNKr9f5f4HFHdx3NXGz7vEh7mNHGw5Lh5EhpYNEQu8rGe3q
+
+# yprv (P2SH-wrapped SegWit private)
+yprv9s21ZrQH143K31xYSDQpPDxsXRTUcvj2iNHm5NUtrGiGG5e2DtALGdso3pGz6ssrdK4PFmM8NSpSBHNqPqm55Qn3LqFtT2emdEXVYsCzC2U
+
+# ypub (P2SH-wrapped SegWit public)
+ypub6QqdH2c5z7956v8EuQ4Cx9uHh2qGk4JsftZr5LvHHPP5CZCGb5d4g8WcEhcAqQs5nXkNd9xftCjNjHR4xgPt4gLxZS8JfbPmBsb7Z7jNM7k
+
+# zprv (native SegWit private)
+zprv9s21ZrQH143K31xYSDQpPDxsXRTUcvj2iNHm5NUtrGiGG5e2DtALGdso3pGz6ssrdK4PFmM8NSpSBHNqPqm55Qn3LqFtT2emdEXVYsCzC2U
+
+# zpub (native SegWit public)
+zpub6rFR7y4Q2AijBEqTUquhVz398htDFrtymD9xYYfG1m4wAcvPhXNfE3EfH1r1ADqtfSdVCToUG868RvUUkgDKf31mGDtKsAYz2oz2AGutZYs
+
+# Testnet variants (tprv, tpub)
+tprv8ZgxMBicQKsPeRBkZ2WjDGdcxRsEhY6u2kgGjjq9dYhKxNzYSaWHN5V14UpYgLJ5E8CvYTsLUjWBj2vKRjx1vZX5nP8t3VTdxjdFgHdLLk1
+
+# Suspect length (xprv_loose pattern)
+xprv9s21ZrQH143K3QTDL4LXw2F7HEK3wJUD2nW2nRk4stbPy6cq3jPPqjiChkVvvNKmPGJxWUtg6LnF5kejMRNNU3TGtRBe

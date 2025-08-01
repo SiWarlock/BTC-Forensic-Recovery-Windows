@@ -1,0 +1,41 @@
+# BIP39 Mnemonic Seed Phrases Test Data
+
+# 12-word seed phrases
+abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon about
+army van defense carry jealous true garbage claim echo media make crunch
+
+# 15-word seed phrases  
+abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon address
+
+# 18-word seed phrases
+abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon agent
+
+# 21-word seed phrases
+abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon about
+
+# 24-word seed phrases (most common)
+abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon art
+army van defense carry jealous true garbage claim echo media make crunch habit survey rebel today abandon abandon abandon abandon abandon abandon abandon abandon abandon
+
+# Multi-line format (common in wallet backups)
+abandon abandon abandon abandon abandon abandon
+abandon abandon abandon abandon abandon about
+
+# JSON embedded seed
+{"seed": "abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon about"}
+
+# Different separators (newlines, tabs)
+abandon	abandon	abandon	abandon	abandon	abandon	abandon	abandon	abandon	abandon	abandon	about
+
+abandon
+abandon
+abandon
+abandon
+abandon
+abandon
+abandon
+abandon
+abandon
+abandon
+abandon
+about

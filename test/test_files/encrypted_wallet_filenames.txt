@@ -1,0 +1,13 @@
+# Encrypted Wallet Filename Test Patterns
+# Source: Research-verified encrypted wallet file patterns
+
+# File paths and names that should trigger encrypted_wallet_filename pattern
+/home/user/wallets/my_wallet.wallet.aes
+/Documents/Bitcoin/backup_wallet.aes.json
+C:\Users\John\AppData\Roaming\wallet_backup.wallet.aes
+./bitcoin_keys/encrypted_backup.aes.json
+
+# Additional patterns
+secure_wallet.wallet.aes
+backup_2024.aes.json
+bitcoin_storage.wallet.aes

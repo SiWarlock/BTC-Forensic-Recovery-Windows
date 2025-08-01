@@ -1,0 +1,18 @@
+# Electrum File Format Tests
+# Source: Electrum wallet file formats
+
+# electrum.dat file content
+electrum.dat
+{
+  "version": "4.2.2",
+  "wallet_type": "standard", 
+  "seed": "abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon about"
+}
+
+# electrum.wallet file content
+electrum.wallet  
+{
+  "version": "4.2.2",
+  "wallet_type": "standard",
+  "master_private_key": "xprv9s21ZrQH143K3QTDL4LXw2F7HEK3wJUD2nW2nRk4stbPy6cq3jPPqjiChkVvvNKmPGJxWUtg6LnF5kejMRNNU3TGtRBeJgk33yuGBxrMPHi"
+}

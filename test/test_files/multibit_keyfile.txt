@@ -1,0 +1,14 @@
+# MultiBit Key and Info File Test
+# This file contains patterns that should trigger multibit_key_file and multibit_info_file
+
+# Simulating multibit.key file content
+multibit.key
+# MultiBit private key data
+5HueCGU8rMjxEXxiPuD5BDku4MkFqeZyd4dZ1jvhTVqvbTLvyTJ
+KwDiBf89QgGbjEhKnhXJuH7LrciVrZi3qYjgd9M7rFU73sVHnoWn
+
+# Simulating multibit.info file content  
+multibit.info
+# MultiBit wallet information
+wallet_version=1.5
+receive_address=1GAehh7TsJAHuUAeKZcXf5CnwuGuGgyX2S

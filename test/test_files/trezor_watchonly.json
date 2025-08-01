@@ -1,0 +1,20 @@
+{
+  "electrum_version": "4.2.2",
+  "wallet_type": "trezor",
+  "use_encryption": false,
+  "keystore": {
+    "type": "hardware",
+    "hw_type": "trezor",
+    "derivation": "m/44'/0'/0'",
+    "root_fingerprint": "4a5e1e4b",
+    "xpub": "xpub6BosfCnifzxcFwrSzQiqu2DBVTshkCXacvNsWGYJVVhhawA7d4R5WSWGFNbi8Aw6ZRc1brxMyWMzG3DSSSSoekkudhUd9yLb6qx39T9nMdj"
+  },
+  "seed_version": 18,
+  "addresses": {
+    "receiving": [
+      "1BvBMSEYstWetqTFn5Au4m4GFg7xJaNVN2",
+      "3J98t1WpEZ73CNmQviecrnyiWrnqRhWNLy"
+    ],
+    "change": ["1FwX6nQzBe3wXf1EE3ZfN8Hv4nGNjbk2zr"]
+  }
+}

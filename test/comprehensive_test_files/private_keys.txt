@@ -1,0 +1,20 @@
+# Bitcoin Private Key Test Data
+# WIF Uncompressed (Base58Check with prefix 5)
+5HpHagT65TZzG1PH3CSu63k8DbpvD8s5ip4nEB3kEsreAnchuDf
+5Kb8kLf9zgWQnogidDA76MzPL6TsZZY36hWXMssSzNydYXYB9KF
+
+# WIF Compressed (Base58Check with prefix K/L)  
+KwdMAjGmerYanjeui5SHS7JkmpZvVipYvB2LJGU1ZxJwYvP98617
+L1aW4aubDFB7yfras2S1mN3bqg9nwySY8nkoLmJebSLD5BWv3ENZ
+
+# Mini Keys (Casascius format starting with S)
+S6c56bnXQiBjk9mqSYE7ykVq7tB7XmEbHZB15y
+S4b3N3oGqDqR5jNRKLrHUpvoCoGxrRZYM5U6x8
+
+# 32-byte Hex Private Keys
+0x1e99423a4ed27608a15a2616a2b0e9e52ced330ac530edcc32c8ffc6a526aedd
+a4b3781e9e5b97a1c9d8e8f7b6a8d2f3c1b5a9e7d6c8f2b1a7e9d5c8b4f3a6e2
+
+# BIP38 Encrypted Keys (password protected)
+6PfQu77ygVyJLZjfvMLyhLMQbYnu5uguoJJ4kMCLqWwPEdfpwANVS13gs7
+6PfLGnQs4Ka1KoWQ5SiQiuTgAG6nRhH4uXLWKsRF8wPKfwGHfgNpNzKQ4

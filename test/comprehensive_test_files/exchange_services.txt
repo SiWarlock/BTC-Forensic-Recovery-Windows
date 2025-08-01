@@ -1,0 +1,21 @@
+# Exchange and Service Pattern Test Data
+
+# Blockchain.com wallet GUID format
+User wallet GUID: 12345678-abcd-1234-5678-1234567890ab
+Another GUID: a1b2c3d4-e5f6-7890-abcd-ef1234567890
+
+# Mt.Gox redeem coupon codes
+Historical Mt.Gox coupon: MG-ABCD123456789
+Another coupon format: MGEFGH0987654321
+
+# Bitcoin Core RPC commands with arguments
+dumpprivkey "1A1zP1eP5QGefi2DMPTfTL5SLmv7DivfNa"
+importprivkey "5HpHagT65TZzG1PH3CSu63k8DbpvD8s5ip4nEB3kEsreAnchuDf"
+backupwallet "/home/user/backup.dat"
+dumpwallet "wallet_backup.txt"
+exportwallet "/tmp/wallet_export.txt"
+walletpassphrase "mypassword" 60
+
+# Commands without quotes
+dumpprivkey 1A1zP1eP5QGefi2DMPTfTL5SLmv7DivfNa
+importprivkey 5HpHagT65TZzG1PH3CSu63k8DbpvD8s5ip4nEB3kEsreAnchuDf

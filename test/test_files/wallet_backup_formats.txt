@@ -1,0 +1,52 @@
+# Various Wallet Backup Formats and File Extensions
+# Source: Research from multiple wallet implementations
+# Verified: January 2025
+
+# Mobile Wallet Backups
+bither.db
+breadwallet.backup
+mycelium.backup
+mycelium_backup_2024-12-15.pdf
+bitcoin_spinner_wallet.backup
+knc.backup
+KnC_wallet_backup_20241215.backup
+
+# Hardware Wallet Files  
+trezor_backup_2024.json
+ledger_backup.json
+
+# Web Wallet Backups
+coinpunk_wallet_xprv_backup.js
+greenaddress_2of2_multisig.json
+coinkite_multisig_backup.pdf
+
+# Encrypted Wallet Files
+wallet.aes.json
+blockchain_wallet.aes.json
+encrypted_bitcoin_wallet.aes
+secure_wallet.wallet.aes
+
+# Generic Wallet Extensions
+bitcoin_wallet.wallet
+my_wallet.bak
+old_wallet.backup
+private_keys.key  
+wallet_data.dat
+encrypted_backup.aes
+
+# MultiBit Extended Files
+multibit_wallet.key
+multibit_config.info
+multibit_hd.key
+multibit_classic.info
+
+# Electrum Extended Files  
+default_wallet.dat
+my_electrum.wallet
+electrum_old.dat
+electrum_backup.wallet
+
+# PDF Wallet Patterns
+%PDF-1.4 bitcoin paper wallet
+%PDF bitcoin private key backup
+%PDF wallet qr codes and addresses

@@ -1,0 +1,12 @@
+# Android Bitcoin Wallet (Schildbach) File Paths
+# Source: https://rewallet.de/en/blog/schildbach-wallet/
+# Verified: Real Android wallet file paths
+
+/data/data/de.schildbach.wallet/files/wallet-protobuf
+/data/data/com.mybitcoin.wallet/files/wallet-protobuf
+/data/data/org.bitcoin.production/files/wallet-protobuf
+
+# Backup files with timestamps
+bitcoin-wallet-backup-2024-12-15-14-30
+bitcoin-wallet-backup-2025-01-01-09-15
+bitcoin-wallet-backup-2023-11-20-18-45

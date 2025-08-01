@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bitcoin-forensic-scanner"
+version = "6.0.0"
+description = "Ultimate Bitcoin Forensic Scanner with enhanced pattern detection"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "nozzins" }]
+dependencies = [
+    "tqdm>=4.66.0",
+    "ecdsa>=0.18.0",
+    "base58>=2.1.1",
+    "py7zr>=0.20.0",
+    "rarfile>=4.1",
+    "regipy>=4.2.0",
+    "python-magic>=0.4.27",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.4.0", "black>=23.0.0", "isort>=5.12.0", "mypy>=1.5.0"]
+forensics = ["volatility3>=2.5.0", "btcrecover>=1.0.0"]
+
+[project.scripts]
+bitcoin-scanner = "scripts.Ultimate_scanner_v6p_implemented:main"
+
+[tool.black]
+line-length = 100
+target-version = ['py39']
+
+[tool.isort]
+profile = "black"
+line_length = 100
+
+[tool.mypy]
+python_version = "3.9"
+warn_return_any = true
+warn_unused_configs = true

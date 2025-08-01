@@ -1,0 +1,24 @@
+{
+  "hive": {
+    "version": "1.5",
+    "backup": {
+      "created": "2016-04-15T10:30:00Z",
+      "type": "full_backup"
+    },
+    "wallet": {
+      "bitcoinkit.wallet": true,
+      "format": "protobuf",
+      "master_seed": "abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon about",
+      "accounts": [
+        {
+          "id": "main",
+          "xpub": "xpub661MyMwAqRbcFtXgS5sYJABqqG9YLmC4Q1Rdap9gSE8NqtwybGhePY2gZ29ESFjqJoCu1Rupje8YtGqsefD265TMg7usUDFdp6W1EGMcet8"
+        }
+      ],
+      "addresses": [
+        "1A1zP1eP5QGefi2DMPTfTL5SLmv7DivfNa",
+        "16UwLL9Risc3QfPqBUvKofHmBQ7wMtjvM"
+      ]
+    }
+  }
+}

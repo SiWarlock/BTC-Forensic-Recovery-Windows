@@ -1,0 +1,25 @@
+# Bitcoin Address Test Data
+
+# Legacy Addresses (P2PKH - starts with 1)
+1A1zP1eP5QGefi2DMPTfTL5SLmv7DivfNa
+1BvBMSEYstWetqTFn5Au4m4GFg7xJaNVN2
+1dice8EMZmqKvrGE4Qc9bUFf9PX3xaYDp
+
+# Legacy Addresses (P2SH - starts with 3)  
+3J98t1WpEZ73CNmQviecrnyiWrnqRhWNLy
+3FupnQyju7hLDriFH4QxgHxh6o8VjdJqeP
+
+# Testnet Legacy Addresses (starts with m/n)
+mzBc4XEFSdzCDcTxAgf6EZXgsZWpztRhef
+n1EKzVZUyRnzP7SJ4K2EReQj7kE6XmgMwE
+
+# Bech32 SegWit Addresses (mainnet bc1)
+bc1qw508d6qejxtdg4y5r3zarvary0c5xw7kv8f3t4
+bc1q5n7e2n8ywgd9pj4kqfh7cqz5c2qr7t6w9e8r5t3d6c4x2z
+
+# Bech32 Testnet Addresses (tb1)
+tb1qw508d6qejxtdg4y5r3zarvary0c5xw7kxpjzsx
+tb1q5n7e2n8ywgd9pj4kqfh7cqz5c2qr7t6w9e8r5t3d6c4x2z
+
+# Bech32 Taproot Addresses (longer format)
+bc1p5d7rjq7g6rdk0kt9e2zlflr7ygmq0qnv0gp0hwpx8ydzg5g4yhs6qcqe7v

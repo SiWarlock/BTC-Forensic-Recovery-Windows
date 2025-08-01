@@ -1,0 +1,34 @@
+{
+  "darkwallet": {
+    "version": "0.8.3",
+    "network": "bitcoin",
+    "pockets": [
+      {
+        "id": "spending",
+        "name": "Main Spending Pocket",
+        "type": "hd",
+        "stealth": true,
+        "master_key": "xprv9s21ZrQH143K3QTDL4LXw2F7HEK3wJUD2nW2nRk4stbPy6cq3jPPqjiChkVvvNKmPGJxWUtg6LnF5kejMRNNU3TGtRBeJgk33yuGBxrMPHi",
+        "addresses": [
+          {
+            "index": 0,
+            "address": "1BvBMSEYstWetqTFn5Au4m4GFg7xJaNVN2",
+            "stealth": "vJmtuUb8ysKiM1HtHQF23FGfjGAKu5sM94UyyjknqhJHNdj5CZzwtpGzeyaATQ2HvuzomNVtiwsTaC9RjFfEqf8g"
+          }
+        ]
+      },
+      {
+        "id": "savings",
+        "name": "Savings Pocket",
+        "type": "multisig",
+        "m": 2,
+        "n": 3
+      }
+    ],
+    "contacts": [],
+    "settings": {
+      "network": "bitcoin",
+      "currency": "BTC"
+    }
+  }
+}

@@ -1,0 +1,18 @@
+# Brainwallet Phrases Test Data
+# Source: Historical brainwallet.org format research
+# Verified: Common brainwallet patterns
+
+# Classic brainwallet phrases that people used
+correct horse battery staple
+the quick brown fox jumps over the lazy dog  
+to be or not to be that is the question
+bitcoin is the future of money
+satoshi nakamoto created bitcoin in 2009
+my super secret brainwallet passphrase 2024
+i love bitcoin and cryptocurrency technology
+remember remember the fifth of november
+
+# Brainwallet with numbers and special characters
+my secure passphrase with numbers 12345
+super-secret-brain-wallet-2024!
+MyComplexBrainWallet#2024$BTC

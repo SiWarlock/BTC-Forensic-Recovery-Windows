@@ -1,0 +1,61 @@
+# Blockchain.com Wallet Backup
+# Generated: 2019-03-15
+# Wallet ID: a6f1a3ce-40bc-4b3d-b01e-8d8e04dda867
+
+{
+  "guid": "a6f1a3ce-40bc-4b3d-b01e-8d8e04dda867",
+  "sharedKey": "1234567890abcdef",
+  "double_encryption": false,
+  "options": {
+    "pbkdf2_iterations": 5000,
+    "fee_per_kb": 10000,
+    "html5_notifications": false,
+    "logout_time": 600000
+  },
+  "addresses": [
+    {
+      "addr": "1A1zP1eP5QGefi2DMPTfTL5SLmv7DivfNa",
+      "priv": "5HueCGU8rMjxEXxiPuD5BDku4MkFqeZyd4dZ1jvhTVqvbTLvyTJ",
+      "label": "Genesis",
+      "created_time": 1231006505,
+      "created_device_name": "javascript_web",
+      "created_device_version": "1.0"
+    },
+    {
+      "addr": "3J98t1WpEZ73CNmQviecrnyiWrnqRhWNLy", 
+      "priv": null,
+      "label": "Watch Only P2SH",
+      "created_time": 1234567890
+    }
+  ],
+  "hd_wallets": [
+    {
+      "seed_hex": "4c7a9640c72dc2099f23715d0c8a0d8a35f8906e3cab61dd3f78b67bf887c9ab",
+      "passphrase": "",
+      "mnemonic": "abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon about",
+      "xpriv": "xprv9s21ZrQH143K3QTDL4LXw2F7HEK3wJUD2nW2nRk4stbPy6cq3jPPqjiChkVvvNKmPGJxWUtg6LnF5kejMRNNU3TGtRBeJgk33yuGBxrMPHi",
+      "xpub": "xpub661MyMwAqRbcFtXgS5sYJABqqG9YLmC4Q1Rdap9gSE8NqtwybGhePY2gZ29ESFjqJoCu1Rupje8YtGqsefD265TMg7usUDFdp6W1EGMcet8",
+      "accounts": [
+        {
+          "label": "My Bitcoin Wallet",
+          "archived": false,
+          "xpriv": "xprv9s21ZrQH143K3QTDL4LXw2F7HEK3wJUD2nW2nRk4stbPy6cq3jPPqjiChkVvvNKmPGJxWUtg6LnF5kejMRNNU3TGtRBeJgk33yuGBxrMPHi",
+          "xpub": "xpub661MyMwAqRbcFtXgS5sYJABqqG9YLmC4Q1Rdap9gSE8NqtwybGhePY2gZ29ESFjqJoCu1Rupje8YtGqsefD265TMg7usUDFdp6W1EGMcet8",
+          "address_labels": [
+            {
+              "index": 0,
+              "label": "bc1qw508d6qejxtdg4y5r3zarvary0c5xw7kv8f3t5"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": {
+    "1234": {
+      "txt": "Mt.Gox withdrawal code: MG-1234567890ABCD",
+      "created": 1371553200,
+      "updated": 1371553200
+    }
+  }
+}

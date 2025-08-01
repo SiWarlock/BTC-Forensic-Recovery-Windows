@@ -1,0 +1,46 @@
+# Wallet File Format Test Data
+
+# Berkeley DB wallet.dat header (Bitcoin Core)
+Content with Berkeley DB btree header: 
+b1050000BTREE data follows...
+
+# Electrum binary seed format (v1)
+Content with Electrum binary seed:
+0100000073656564abcdef1234567890abcdef1234567890abcdef1234567890
+
+# Electrum JSON seed format (v2+)
+{
+  "seed": "abcdef1234567890abcdef1234567890abcdef1234567890abcdef1234567890",
+  "version": 2
+}
+
+# Electrum master private key in JSON
+{
+  "master_private_key": "xprv9s21ZrQH143K3QTDL4LXw2F7HEK3wJUD2nW2nRk4stbPy6cq3jPPqjiChkVvvNKmPGJxWUtg6LnF5kejMRNNU3TGtRBeJgk33yuGBxrMPHi",
+  "wallet_type": "standard"
+}
+
+# Armory XML wallet export
+<wallet version="1.35">
+  <wallet walletversion="1.35" labelname="Primary Wallet" description="">
+    <blockchain magicbytes="F9BEB4D9" blockchain="Main" headerhashbe="00000000000000000000000000000000"/>
+  </wallet>
+</wallet>
+
+# MultiBit Classic wallet header
+org.bitcoin.production wallet data
+multibit wallet version 1.5.19
+
+# MultiBit protobuf marker
+Content with org.multibit marker in protobuf format
+
+# Paper wallet ASCII armour
+-----BEGIN BTC PRIVATE KEY-----
+5HpHagT65TZzG1PH3CSu63k8DbpvD8s5ip4nEB3kEsreAnchuDf
+-----END BTC PRIVATE KEY-----
+
+# OpenSSL encrypted private key
+-----BEGIN ENCRYPTED PRIVATE KEY-----
+MIIFHDBOBgkqhkiG9w0BBQ0wQTApBgkqhkiG9w0BBQwwHAQIgkr7Xn6L6rYCAggA
+MAwGCCqGSIb3DQIJAYuiBQAwFAYIKoZIhvcNAwcECIYpw4VQAlvdBIIEyNPjCCvh
+-----END ENCRYPTED PRIVATE KEY-----
